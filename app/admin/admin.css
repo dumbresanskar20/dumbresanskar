@@ -1,0 +1,194 @@
+.admin .login {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 20px;
+  background: radial-gradient(ellipse at top, #32291b, #101010 70%);
+}
+.login form {
+  width: min(100%, 440px);
+}
+.admin .panel,
+.tableWrap {
+  border: 1px solid #ffffff20;
+  border-radius: 16px;
+  background: #191918;
+  padding: 24px;
+  min-width: 0;
+}
+.admin h1 {
+  font-size: clamp(32px, 4vw, 56px);
+  margin: 15px 0 30px;
+}
+.admin h2 {
+  font-size: 25px;
+  margin: 14px 0;
+}
+.admin .panel p,
+.editor p {
+  font-size: 14px;
+}
+.dashboard {
+  display: grid;
+  grid-template-columns: 254px minmax(0, 1fr);
+}
+.dashboard aside {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  padding: 26px 18px;
+  overflow-y: auto;
+  background: #171715;
+  border-right: 1px solid #ffffff15;
+  scrollbar-width: thin;
+}
+.dashboard nav {
+  display: grid;
+  margin-top: 26px;
+}
+.dashboard nav button {
+  text-align: left;
+  font-size: 14px;
+  padding: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border-radius: 9px;
+}
+.dashboard nav button:hover,
+.dashboard nav [aria-current] {
+  background: #f5d98b12;
+  color: var(--gold);
+}
+.adminMain {
+  padding: 5vw;
+  min-width: 0;
+}
+.metrics,
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 168px), 1fr));
+  gap: 12px;
+}
+.charts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.metrics b {
+  display: block;
+  font-size: 38px;
+  color: var(--gold);
+}
+.adminBar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 22px;
+  align-items: center;
+}
+.adminBar > select {
+  max-width: 200px;
+}
+.admin .tableWrap {
+  overflow: auto;
+  padding: 0;
+}
+.admin table {
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+}
+.admin th,
+.admin td {
+  padding: 15px;
+  border-bottom: 1px solid #fff1;
+}
+.admin th {
+  color: var(--gold);
+}
+.admin td small {
+  display: block;
+  color: #bbb;
+}
+.admin summary {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.shade {
+  position: fixed;
+  inset: 0;
+  background: #000b;
+}
+.editor {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100dvh;
+  width: min(94vw, 600px);
+  background: #1a1a18;
+  overflow: auto;
+  padding: clamp(22px, 4vw, 48px);
+}
+.editor .form {
+  margin-top: 22px;
+}
+.editor .actions {
+  position: sticky;
+  bottom: 0;
+  padding: 15px;
+  background: #1a1a18;
+}
+.editor small {
+  color: #b6b1a8;
+  display: block;
+  margin: 8px 0;
+}
+.editor .form input[type="file"] {
+  font-size: 13px;
+}
+.admin input::file-selector-button {
+  cursor: pointer;
+  margin-right: 12px;
+  color: var(--gold);
+}
+.mobileAdmin {
+  display: none;
+}
+@media (max-width: 900px) {
+  .dashboard {
+    display: block;
+  }
+  .dashboard aside {
+    height: auto;
+    z-index: 3;
+    padding: 16px 5vw;
+    max-height: 90dvh;
+  }
+  .mobileAdmin {
+    display: block;
+    position: absolute;
+    right: 5vw;
+    top: 22px;
+  }
+  .dashboard aside:not(.expanded) nav {
+    display: none;
+  }
+  .adminBar {
+    flex-wrap: wrap;
+  }
+  .adminBar > select {
+    max-width: none;
+  }
+  .charts {
+    grid-template-columns: 1fr;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .metrics .panel {
+    padding: 14px;
+  }
+  .admin th,
+  .admin td {
+    padding: 9px;
+    font-size: 12px;
+  }
+}

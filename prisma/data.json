@@ -1,0 +1,554 @@
+{
+  "personalProfile": [
+    {
+      "title": "Sanskar Dumbre",
+      "designation": "Full Stack Developer & Aspiring Software Engineer",
+      "tagline": "Turning Ideas Into Digital Reality.",
+      "intro": "Passionate about building responsive websites, scalable applications and innovative digital solutions.",
+      "objective": "To work as a software engineer building scalable web applications and custom software.",
+      "summary": "I am a Computer Engineering student and aspiring Software Engineer with a strong foundation in full-stack web development and Python. I enjoy developing responsive websites, building REST APIs and implementing secure authentication systems."
+    }
+  ],
+  "homepageContent": [
+    {
+      "title": "PORTFOLIO",
+      "label": "DEVELOPER · CREATOR · INNOVATOR",
+      "supporting": "Passionate about building responsive websites, scalable applications and innovative digital solutions.",
+      "primary": "Explore Projects",
+      "secondary": "View Resume"
+    }
+  ],
+  "profileImage": [
+    {
+      "title": "Hero silhouette",
+      "section": "hero",
+      "image": "/media/studio.webp",
+      "alt": "Sanskar Dumbre in a black suit"
+    },
+    {
+      "title": "Close-up",
+      "section": "closeup",
+      "image": "/media/portrait.webp",
+      "alt": "Close-up portrait of Sanskar Dumbre"
+    },
+    {
+      "title": "Full-length portrait",
+      "section": "about",
+      "image": "/media/formal.webp",
+      "alt": "Sanskar in formal attire"
+    },
+    {
+      "title": "At work",
+      "section": "work",
+      "image": "/media/workspace.webp",
+      "alt": "Sanskar working on a laptop"
+    },
+    {
+      "title": "Contact portrait",
+      "section": "contact",
+      "image": "/media/seated.webp",
+      "alt": "Seated portrait of Sanskar"
+    }
+  ],
+  "aboutContent": [
+    {
+      "title": "About me",
+      "body": "I am a Computer Engineering student and aspiring Software Engineer with a strong foundation in full-stack web development and Python. I enjoy developing responsive websites, building REST APIs and implementing secure authentication systems.\n\nMy interests include software development, database management, scalable web applications and artificial intelligence. I am passionate about continuous learning, problem-solving and transforming ideas into practical digital solutions.",
+      "interests": "Full Stack Development\nSoftware Engineering\nBackend Development\nWeb Application Development\nArtificial Intelligence\nCustom Software Development",
+      "philosophy": "I start with the problem people need to solve, then design the interface, API and database around it."
+    }
+  ],
+  "skill": [
+    {
+      "title": "C",
+      "category": "Programming Languages",
+      "featured": false
+    },
+    {
+      "title": "C++",
+      "category": "Programming Languages",
+      "featured": true
+    },
+    {
+      "title": "Java",
+      "category": "Programming Languages",
+      "featured": false
+    },
+    {
+      "title": "JavaScript",
+      "category": "Programming Languages",
+      "featured": true
+    },
+    {
+      "title": "Python",
+      "category": "Programming Languages",
+      "featured": true
+    },
+    {
+      "title": "PHP",
+      "category": "Programming Languages",
+      "featured": false
+    },
+    {
+      "title": "SQL",
+      "category": "Programming Languages",
+      "featured": false
+    },
+    {
+      "title": "HTML5",
+      "category": "Frontend Development",
+      "featured": true
+    },
+    {
+      "title": "CSS3",
+      "category": "Frontend Development",
+      "featured": true
+    },
+    {
+      "title": "Bootstrap",
+      "category": "Frontend Development",
+      "featured": false
+    },
+    {
+      "title": "Tailwind CSS",
+      "category": "Frontend Development",
+      "featured": true
+    },
+    {
+      "title": "React.js",
+      "category": "Frontend Development",
+      "featured": true
+    },
+    {
+      "title": "Next.js",
+      "category": "Frontend Development",
+      "featured": true
+    },
+    {
+      "title": "Responsive Web Design",
+      "category": "Frontend Development",
+      "featured": false
+    },
+    {
+      "title": "Node.js",
+      "category": "Backend Development",
+      "featured": true
+    },
+    {
+      "title": "Express.js",
+      "category": "Backend Development",
+      "featured": false
+    },
+    {
+      "title": "Django",
+      "category": "Backend Development",
+      "featured": true
+    },
+    {
+      "title": "REST API Development",
+      "category": "Backend Development",
+      "featured": false
+    },
+    {
+      "title": "Authentication and Authorization",
+      "category": "Backend Development",
+      "featured": false
+    },
+    {
+      "title": "MongoDB",
+      "category": "Databases",
+      "featured": false
+    },
+    {
+      "title": "MySQL",
+      "category": "Databases",
+      "featured": true
+    },
+    {
+      "title": "MongoDB Atlas",
+      "category": "Databases",
+      "featured": false
+    },
+    {
+      "title": "DBMS Concepts",
+      "category": "Databases",
+      "featured": false
+    },
+    {
+      "title": "Git",
+      "category": "Development Tools and Deployment",
+      "featured": true
+    },
+    {
+      "title": "GitHub",
+      "category": "Development Tools and Deployment",
+      "featured": false
+    },
+    {
+      "title": "VS Code",
+      "category": "Development Tools and Deployment",
+      "featured": false
+    },
+    {
+      "title": "Vercel",
+      "category": "Development Tools and Deployment",
+      "featured": false
+    },
+    {
+      "title": "Data Structures",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Object-Oriented Programming",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Operating Systems",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Computer Networks",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Computer Organization",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Software Engineering",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Database Management Systems",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Hardware Fundamentals",
+      "category": "Computer Science Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Communication",
+      "category": "Soft Skills",
+      "featured": false
+    },
+    {
+      "title": "Problem Solving",
+      "category": "Soft Skills",
+      "featured": false
+    },
+    {
+      "title": "Team Collaboration",
+      "category": "Soft Skills",
+      "featured": false
+    },
+    {
+      "title": "Quick Learning",
+      "category": "Soft Skills",
+      "featured": false
+    },
+    {
+      "title": "Adaptability",
+      "category": "Soft Skills",
+      "featured": false
+    },
+    {
+      "title": "Time Management",
+      "category": "Soft Skills",
+      "featured": false
+    },
+    {
+      "title": "Analytical Thinking",
+      "category": "Soft Skills",
+      "featured": false
+    }
+  ],
+  "project": [
+    {
+      "title": "Rainbow Preschool – Bunnyland Preschool",
+      "category": "Educational Website",
+      "slug": "bunnyland",
+      "url": "https://bunnylandpreschool-talegaon-dabhade.com",
+      "description": "Developed a responsive, multi-section preschool admissions website to establish the institution's digital presence and simplify parent enquiries.",
+      "features": "Responsive website design\nPreschool information\nAdmissions-focused content\nParent enquiry functionality\nMulti-section website structure",
+      "featured": false
+    },
+    {
+      "title": "MealBook",
+      "category": "SaaS Platform / Full Stack Application",
+      "slug": "mealbook",
+      "url": "https://mealbook.in",
+      "description": "MealBook is a multi-tenant digital canteen and mess management platform designed for college canteens and hostel messes. It aims to simplify food ordering and reduce queues through digital applications and centralized management.",
+      "features": "Multi-tenant SaaS architecture\nStudent web application\nAndroid application\nLive kitchen display\nSuper-admin console\nClient onboarding\nSubscription management",
+      "featured": true,
+      "technologies": "React\nCapacitor"
+    },
+    {
+      "title": "IntellxSkill Technologies",
+      "category": "EdTech / Business Website",
+      "slug": "intellxskill",
+      "url": "https://intellxskill.in",
+      "description": "Developed a responsive website for an educational technology company's Cloud Data Analytics and Business Intelligence training program.",
+      "features": "Training program information\nCurriculum presentation\nCourse-related information\nResponsive website layout\nJob assistance information",
+      "featured": false
+    },
+    {
+      "title": "The Janta Journal",
+      "category": "Digital News Platform",
+      "slug": "janta-journal",
+      "url": "https://jantajournal.in",
+      "description": "Developed a digital news platform with category-based navigation, a reader-friendly interface and responsive cross-device accessibility.",
+      "features": "Category-based news navigation\nResponsive design\nReader-friendly layouts\nSEO-ready metadata\nVercel deployment",
+      "featured": false
+    },
+    {
+      "title": "Dynamic Website Portal",
+      "category": "Dynamic Website Management System",
+      "slug": "dynamic-website-portal",
+      "url": "https://dynamicwebsiteportal.in",
+      "description": "A customizable dynamic website platform designed to provide schools, colleges and businesses with professional websites and centralized content management capabilities.\n\nThe platform aims to allow organizations to update website information without requiring frequent source code modifications.",
+      "features": "Dynamic content management\nDedicated admin dashboard\nSecure administrator access\nResponsive website design\nDatabase-driven content\nStructured educational information\nNews and announcement management\nFaculty and staff information\nGallery management\nEnquiry management\nAccreditation-related information organization",
+      "featured": true,
+      "stage": "School portal live",
+      "offerings": "School Dynamic Website Portal · Live\nCollege NAAC Website Portal · Planned\nCollege NBA Website Portal · Planned\nBusiness Dynamic Website Portal · Planned\nMySQL · Planned for the broader platform"
+    },
+    {
+      "title": "FitPulse",
+      "category": "Gym Management Software",
+      "slug": "fitpulse",
+      "url": "https://fitpulse-zeta-five.vercel.app/",
+      "description": "FitPulse is a gym management software application designed to simplify gym operations through dedicated admin and member dashboards.",
+      "features": "Gym management application\nDedicated admin dashboard\nDedicated member dashboard\nBackend development contribution\nVercel deployment",
+      "featured": true,
+      "role": "Backend Developer",
+      "gallery": "/media/fitpulse.webp\n/media/fitpulse-phone.webp"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Engineer Intern",
+      "company": "Wallnetsafe Technologies Private Limited",
+      "duration": "October 2026 – Present",
+      "description": "Contributing to web and mobile application development, frontend and backend systems.",
+      "start": "2026-10-01",
+      "end": "2027-04-01",
+      "current": true,
+      "mode": "Remote"
+    },
+    {
+      "title": "MERN Stack Developer Intern",
+      "company": "SkillFied Mentor",
+      "duration": "15 June 2026 – 15 July 2026",
+      "description": "Developed responsive frontend interfaces using React.js, HTML5, CSS3 and JavaScript.",
+      "start": "2026-06-15",
+      "end": "2026-07-15",
+      "current": false
+    },
+    {
+      "title": "Full Stack Development in Python Intern",
+      "company": "Sumago Infotech Pvt. Ltd.",
+      "duration": "June 2024 – July 2024",
+      "description": "Completed six weeks of industrial training using HTML, CSS, Python and Django.",
+      "start": "2024-06",
+      "end": "2024-07",
+      "current": false
+    }
+  ],
+  "education": [
+    {
+      "title": "Bachelor of Engineering (B.E.)",
+      "institution": "Dr. D. Y. Patil College of Engineering and Innovation",
+      "specialization": "Computer Engineering",
+      "stage": "Currently Pursuing",
+      "score": "8.64",
+      "scoreType": "SGPA"
+    },
+    {
+      "title": "Diploma in Computer Engineering",
+      "institution": "Samarth Polytechnic, Belhe",
+      "duration": "2022–2025",
+      "score": "88.47%",
+      "scoreType": "Percentage"
+    },
+    {
+      "title": "Secondary School Certificate (SSC)",
+      "institution": "Late Prof. Ramkrushna More English Medium School",
+      "duration": "2012–2022",
+      "score": "79.20%",
+      "scoreType": "Percentage"
+    }
+  ],
+  "service": [
+    {
+      "title": "Full Stack Development",
+      "description": "Development of complete web applications with integrated frontend, backend and database functionality.",
+      "icon": "Layers"
+    },
+    {
+      "title": "Website Development",
+      "description": "Development of responsive, modern and professional websites for different industries.",
+      "icon": "Globe"
+    },
+    {
+      "title": "Custom Software Development",
+      "description": "Development of customized software solutions based on specific organizational requirements.",
+      "icon": "Code"
+    },
+    {
+      "title": "Dynamic Website Development",
+      "description": "Development of database-driven websites with dedicated content management functionality.",
+      "icon": "Database"
+    },
+    {
+      "title": "E-commerce Development",
+      "description": "Development of online shopping platforms with product management, cart and checkout functionality.",
+      "icon": "Cart"
+    },
+    {
+      "title": "Admin Dashboard Development",
+      "description": "Development of centralized dashboards for managing application content, users and operational information.",
+      "icon": "Panels"
+    },
+    {
+      "title": "AI-Based Application Development",
+      "description": "Development of applications incorporating appropriate AI-powered functionality and automation.",
+      "icon": "Brain"
+    },
+    {
+      "title": "Website Maintenance",
+      "description": "Website updates, bug fixes, performance improvements and ongoing technical maintenance.",
+      "icon": "Wrench"
+    }
+  ],
+  "socialLink": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/dumbresanskar20"
+    },
+    {
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sanskar-dumbre-a60404354"
+    }
+  ],
+  "siteSettings": [
+    {
+      "title": "Sanskar Dumbre",
+      "wordmark": "SD",
+      "footer": "Sanskar Dumbre",
+      "introEnabled": true
+    }
+  ],
+  "resume": [
+    {
+      "title": "Resume",
+      "status": "DRAFT"
+    }
+  ],
+  "seoSettings": [
+    {
+      "title": "Sanskar Dumbre | Full Stack Developer",
+      "page": "/",
+      "indexable": true,
+      "image": "/media/workspace.webp",
+      "description": "Passionate about building responsive websites, scalable applications and innovative digital solutions."
+    }
+  ],
+  "certificate": [
+    {
+      "title": "MERN Stack Development",
+      "category": "Internship and Industrial Training",
+      "issuer": "SkillFied Mentor",
+      "date": "15 July 2026",
+      "duration": "15 June 2026 – 15 July 2026",
+      "description": "Successfully completed a one-month internship in MERN Stack Development.",
+      "featured": true,
+      "image": "/media/skillfied.jpg",
+      "pdf": "/media/skillfied.pdf"
+    },
+    {
+      "title": "Full Stack Python Development with Django",
+      "category": "Internship and Industrial Training",
+      "issuer": "Sumago Infotech Pvt. Ltd.",
+      "duration": "3 June 2024 – 13 July 2024",
+      "description": "Successfully completed a six-week industrial training program in Full Stack Python Development with Django.",
+      "featured": false,
+      "image": "/media/sumago.jpg",
+      "pdf": "/media/sumago.pdf"
+    },
+    {
+      "title": "Internship Program Completion",
+      "category": "Internship and Industrial Training",
+      "issuer": "V2V EDTECH LLP",
+      "duration": "7 June – 22 July",
+      "description": "Successfully completed the compulsory internship program at V2V EDTECH LLP.",
+      "featured": false,
+      "image": "/media/v2v.jpg",
+      "pdf": "/media/v2v.pdf"
+    },
+    {
+      "title": "PromptWars 2026 × BRAIN DYPCOEI",
+      "category": "Hackathons and Technical Participation",
+      "date": "9 October 2026",
+      "description": "Participated in a one-day AI vibe-coding hackathon and deployed a working AI prototype using Google Antigravity.",
+      "featured": true,
+      "image": "/media/promptwars.jpg",
+      "pdf": "/media/promptwars.pdf"
+    },
+    {
+      "title": "Pixel War 2K26",
+      "category": "Hackathons and Technical Participation",
+      "date": "7 March 2026",
+      "description": "Participated in a UI/UX design competition organized by the Department of Artificial Intelligence and Data Science, DYPCOEI, in association with BRAIN Student Chapter.",
+      "featured": false,
+      "image": "/media/pixel-war.jpg",
+      "pdf": "/media/pixel-war.pdf"
+    },
+    {
+      "title": "10th State-Level Technical Quiz Competition",
+      "category": "Hackathons and Technical Participation",
+      "issuer": "Samarth Polytechnic, Belhe",
+      "date": "5 October 2024",
+      "description": "Participated in a state-level technical competition for diploma students.",
+      "featured": false,
+      "image": "/media/technical-quiz.jpg",
+      "pdf": "/media/technical-quiz.pdf"
+    }
+  ],
+  "achievement": [
+    {
+      "title": "Selected Member of Incubation Centre",
+      "category": "Certificate of Appreciation",
+      "issuer": "Dr. D. Y. Patil College of Engineering & Innovation",
+      "description": "Recognized for selection as a member of the Incubation Centre, with practical exposure to full-stack development, software industry practices, technical learning and real-world development projects.",
+      "featured": true,
+      "image": "/media/incubation.jpg",
+      "pdf": "/media/incubation.pdf"
+    },
+    {
+      "title": "SRUJAN 2025",
+      "category": "International-Level Technical Project Competition",
+      "issuer": "Samarth College of Engineering & Management, Belhe",
+      "date": "26 March 2025",
+      "description": "Participated in the international-level technical project competition organized for degree and diploma students.",
+      "featured": false,
+      "image": "/media/srujan.jpg",
+      "pdf": "/media/srujan.pdf"
+    },
+    {
+      "title": "Samarth Youth Festival 2023",
+      "category": "Inter-College Quiz Competition",
+      "date": "21–25 February 2023",
+      "description": "Received a Certificate of Achievement for active participation in the inter-college quiz competition during Samarth Youth Festival 2023.",
+      "featured": false,
+      "image": "/media/youth-festival.jpg",
+      "pdf": "/media/youth-festival.pdf"
+    }
+  ]
+}

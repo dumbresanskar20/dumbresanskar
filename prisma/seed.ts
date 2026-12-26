@@ -21,7 +21,8 @@ try {
         }
       }
     },
-    { timeout: 90000 },
+    // Nested relation writes can require hundreds of round trips to hosted MySQL.
+    { timeout: 300000 },
   );
   console.log("Seed complete");
 } finally {

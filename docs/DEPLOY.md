@@ -33,6 +33,13 @@ npx prisma migrate status
 
 ## Release
 
+Run `npm run db:check` with the intended runtime environment before deploying.
+It uses the app's database client to read published profile, settings and project
+counts. A successful build alone does not verify dynamic pages. Use a dedicated
+application database in `DATABASE_URL`, never a system schema such as `sys`.
+When rotating a CA, update `MYSQL_CA` in Vercel as well as locally. Paste the PEM
+without surrounding quotes in Vercel. Keep the certificate and credentials out of Git.
+
 Import the repository through the Vercel GitHub integration. Choose the Next.js preset, Node.js 24, the directory containing package.json, `npm ci` and `npm run build`. Use the normal Next.js output. Configure the runtime MySQL URL, pool size, optional CA, both origins, auth secret, Cloudinary variables and any SMTP values under project environment settings. Set the correct scope for each value. Avoid copying local test or administrator setup credentials into the deployment.
 
 When authorized, deploy the main branch. Under project domain settings, add the custom domain, copy the DNS records shown by Vercel into the DNS provider and wait for verification and HTTPS. Redirect alternate hostnames to the canonical hostname. Rebuild after changing origins, especially the public site URL.

@@ -15,7 +15,7 @@ function createClient() {
     ssl: secure
       ? {
           rejectUnauthorized: true,
-          ca: process.env.MYSQL_CA?.replace(/\\n/g, "\n"),
+          ca: process.env.MYSQL_CA?.replace(/\\n/g, "\n").trim() || undefined,
         }
       : undefined,
     allowPublicKeyRetrieval: !secure,

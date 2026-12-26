@@ -7,6 +7,7 @@
     "build": "prisma generate && next build --webpack",
     "start": "next start",
     "postinstall": "prisma generate && node scripts/worker.mjs",
+    "db:check": "tsx scripts/check-db.ts",
     "db:seed": "tsx prisma/seed.ts",
     "admin:setup": "tsx scripts/setup.ts",
     "lint": "eslint .",

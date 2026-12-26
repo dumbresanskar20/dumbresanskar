@@ -12,9 +12,12 @@ test("cinematic introduction, menu and route transitions", async ({ page }) => {
   await page.goto("/");
   const skip = page.getByRole("button", { name: /Skip intro/ });
   await expect(skip).toBeVisible();
+  const poster = page.locator(".poster");
+  const fontSize = await poster.evaluate((el) => getComputedStyle(el).fontSize);
   await page.waitForTimeout(980);
   await page.screenshot({ path: "test-results/intro.png" });
   await expect(skip).toBeHidden();
+  await expect(poster).toHaveCSS("font-size", fontSize);
   await expect(page.locator(".heroImage")).toHaveCSS("opacity", "1");
   await expect(page.locator(".heroCopy")).toHaveCSS("opacity", "1");
   await page.getByRole("button", { name: "Menu" }).click();
@@ -39,9 +42,15 @@ test("cinematic introduction, menu and route transitions", async ({ page }) => {
   expect(errors).toEqual([]);
 });
 test("skip intro immediately", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/");
-  await page.getByRole("button", { name: /Skip intro/ }).click();
+  const skip = page.getByRole("button", { name: /Skip intro/ });
+  await expect(skip).toBeVisible();
+  const poster = page.locator(".poster");
+  const fontSize = await poster.evaluate((el) => getComputedStyle(el).fontSize);
+  await skip.click();
+  await expect(poster).toHaveCSS("font-size", fontSize);
   await expect(page.locator(".heroCopy")).toHaveCSS("opacity", "1");
 });
 test("responsive pages, published projects, navigation, no script or image failures", async ({

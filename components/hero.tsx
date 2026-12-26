@@ -42,10 +42,12 @@ export default function Hero({
         done = true;
         tl?.kill();
         split?.revert();
+        // Keep the inline --length used to size the title after the reveal.
+        gsap.set(q(".poster"), { clearProps: "clipPath" });
         gsap.set(
           [
             ...q(
-              ".heroCopy,.heroEnd,.heroBottom,.heroImage,.poster,.heroName,.sweep,.shape,.loader,.draw",
+              ".heroCopy,.heroEnd,.heroBottom,.heroImage,.heroName,.sweep,.shape,.loader,.draw",
             ),
             nav,
           ],
